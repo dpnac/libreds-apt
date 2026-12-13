@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # LibreDS — DPNAC
-# Manage the APT signing keys and the deploy key in one self-contained folder.
+# Manage the APT signing keys in one self-contained folder.
 #
 #   tools/apt-keys.sh init  [DIR]   create the keys (once)
 #   tools/apt-keys.sh renew [DIR]   extend the signing subkey by 3 years
@@ -77,14 +77,6 @@ next_steps() {
 Fichiers à utiliser (voir README.md de libreds-apt) :
   $dir/github/APT_SIGNING_KEY.asc        -> secret APT_SIGNING_KEY (environnement release de dpnac/libreds)
   votre phrase de passe                  -> secret APT_SIGNING_PASSPHRASE
-EOF
-	if [ -f "$dir/github/APT_REPO_DEPLOY_KEY" ]; then
-		cat << EOF
-  $dir/github/APT_REPO_DEPLOY_KEY        -> secret APT_REPO_DEPLOY_KEY
-  $dir/github/libreds-apt-deploy.pub     -> Deploy key (écriture) de dpnac/libreds-apt
-EOF
-	fi
-	cat << EOF
   $dir/key.asc                           -> clé publique (publiée par la release)
 
 Une fois les secrets enregistrés dans GitHub, supprimez le dossier github/ :
@@ -95,7 +87,6 @@ EOF
 
 case "$cmd" in
 init)
-	need ssh-keygen
 	[ ! -e "$dir" ] || die "$dir existe déjà ; choisissez un autre dossier ou utilisez « renew »."
 	mkdir -p "$GNUPGHOME"
 	chmod 700 "$dir" "$GNUPGHOME"
@@ -107,8 +98,6 @@ init)
 	gpg --quick-add-key "$fpr" ed25519 sign "$SUBKEY_VALIDITY"
 	sub=$(signing_fpr "$fpr")
 	export_files "$fpr" "$sub"
-	ssh-keygen -q -t ed25519 -N "" -C "libreds-apt deploy" -f "$dir/github/APT_REPO_DEPLOY_KEY"
-	mv "$dir/github/APT_REPO_DEPLOY_KEY.pub" "$dir/github/libreds-apt-deploy.pub"
 	info
 	next_steps
 	;;

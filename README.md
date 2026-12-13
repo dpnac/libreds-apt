@@ -24,8 +24,10 @@ Tag sans `-` (`v1.2.0`) → composant `stable` ; tag avec `-` (`v1.2.0-rc1`) →
   dossier de clés (voir plus bas), protégée par votre phrase de passe.
 - **Sous-clé de signature GPG** (3 ans) : confiée à GitHub Actions, elle signe le dépôt.
   Sa phrase de passe est celle de la clé maîtresse.
-- **Clé SSH de déploiement** : permet au workflow de pousser dans ce dépôt, et à rien d'autre.
-  Elle n'est conservée que dans GitHub ; si elle est perdue, on en crée une nouvelle.
+- **GitHub App `libreds-apt-publisher`** : permet au workflow de pousser dans ce dépôt, et à rien
+  d'autre (les clés de déploiement SSH sont interdites par la politique de l'organisation dpnac).
+  Le workflow en tire un jeton valable une heure. Sa clé privée n'est conservée que dans GitHub ;
+  si elle est perdue, on en génère une nouvelle.
 
 `tools/apt-keys.sh` range tout dans **un seul dossier** (par défaut `libreds-apt-keys`), avec son
 propre trousseau GnuPG (`gnupg/`) : votre trousseau personnel n'est pas touché, et changer de
@@ -34,7 +36,7 @@ poste revient à copier ce dossier.
 ## Mise en place (une seule fois)
 
 Poste : Linux, macOS ou Windows avec WSL. Prérequis :
-`sudo apt install gnupg openssh-client git` (Debian/Ubuntu) ou `brew install gnupg` (macOS).
+`sudo apt install gnupg git` (Debian/Ubuntu) ou `brew install gnupg` (macOS).
 
 ### Étape 1 — Créer les clés (sur votre poste)
 
@@ -51,19 +53,26 @@ de passe. Le script affiche ensuite les empreintes et la liste des fichiers prod
 ~/libreds-apt-keys/
 ├── gnupg/                         clé maîtresse + sous-clé (à garder hors ligne)
 ├── key.asc                        clé publique
-└── github/                        à téléverser dans GitHub puis à supprimer
-    ├── APT_SIGNING_KEY.asc
-    ├── APT_REPO_DEPLOY_KEY
-    └── libreds-apt-deploy.pub
+└── github/
+    └── APT_SIGNING_KEY.asc        à téléverser dans GitHub puis à supprimer
 ```
 
 Ne créez pas ce dossier dans un dépôt git.
 
-### Étape 2 — Clé de déploiement
+### Étape 2 — GitHub App d'écriture dans libreds-apt
 
-1. Affichez la clé publique : `cat ~/libreds-apt-keys/github/libreds-apt-deploy.pub`
-2. **dpnac/libreds-apt** › Settings › Deploy keys › **Add deploy key** :
-   titre `release workflow`, collez la ligne, cochez **Allow write access**, Add key.
+1. Organisation **dpnac** › Settings › Developer settings › GitHub Apps › **New GitHub App** :
+   - GitHub App name : `libreds-apt-publisher` (le nom doit être unique sur GitHub ; s'il est
+     pris, `dpnac-libreds-apt-publisher`) ;
+   - Homepage URL : `https://github.com/dpnac/libreds-apt` ;
+   - Webhook : **décochez Active** ;
+   - Permissions › Repository permissions › **Contents : Read and write** (rien d'autre) ;
+   - Where can this GitHub App be installed? **Only on this account** ;
+   - **Create GitHub App**.
+2. Sur la page de l'app : notez le **Client ID** (commence par `Iv`), puis
+   Private keys › **Generate a private key** : un fichier `.pem` est téléchargé.
+3. Menu de gauche › **Install App** › Install (dpnac) › **Only select repositories** ›
+   `libreds-apt` › Install.
 
 ### Étape 3 — Environnement `release` et secrets
 
@@ -73,18 +82,25 @@ Ne créez pas ce dossier dans un dépôt git.
    Save protection rules.
 2. **Deployment branches and tags** : Selected branches and tags › Add rule ›
    type **Tag**, motif `v*`.
-3. **Environment secrets** › Add environment secret, trois fois :
+3. **Environment variables** › Add environment variable :
 
 | Nom | Valeur |
 |---|---|
+| `APT_APP_CLIENT_ID` | le Client ID de l'étape 2 |
+
+4. **Environment secrets** › Add environment secret, trois fois :
+
+| Nom | Valeur |
+|---|---|
+| `APT_APP_PRIVATE_KEY` | tout le contenu du fichier `.pem` de l'étape 2, lignes `-----BEGIN…` et `-----END…` comprises |
 | `APT_SIGNING_KEY` | tout le contenu de `cat ~/libreds-apt-keys/github/APT_SIGNING_KEY.asc`, lignes `-----BEGIN…` et `-----END…` comprises |
 | `APT_SIGNING_PASSPHRASE` | votre phrase de passe |
-| `APT_REPO_DEPLOY_KEY` | tout le contenu de `cat ~/libreds-apt-keys/github/APT_REPO_DEPLOY_KEY`, lignes `-----BEGIN…` et `-----END…` comprises |
 
 Puis supprimez les copies et sauvegardez le dossier (voir « Sauvegarde ») :
 
 ```sh
 rm -r ~/libreds-apt-keys/github
+rm ~/Downloads/libreds-apt-publisher.*.private-key.pem   # le .pem téléchargé
 ```
 
 ### Étape 4 — DNS
@@ -161,9 +177,8 @@ trousseau : `eval "$(./libreds-apt/tools/apt-keys.sh shell ~/libreds-apt-keys)"`
 par `info`). Avant cette date : `apt-keys.sh init` dans un nouveau dossier, remplacez les secrets
 (étape 3), committez la nouvelle `key.asc` ici et prévenez les utilisateurs de retélécharger la clé.
 
-**Clé de déploiement perdue ou compromise** — supprimez-la dans Deploy keys, puis :
-`ssh-keygen -t ed25519 -N "" -C "libreds-apt deploy" -f deploy` et refaites l'étape 2 et le secret
-`APT_REPO_DEPLOY_KEY`.
+**Clé de la GitHub App perdue ou compromise** — page de l'app › Private keys : générez-en une
+nouvelle, remplacez le secret `APT_APP_PRIVATE_KEY`, puis supprimez l'ancienne clé de la liste.
 
 ## Prolonger la sous-clé (avant expiration)
 
