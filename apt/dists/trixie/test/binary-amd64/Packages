@@ -1,5 +1,5 @@
 Package: libreds
-Version: 0.1.0~rc7
+Version: 0.1.0~rc8
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 13968
@@ -8,15 +8,15 @@ Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/test/libr/libreds/libreds_0.1.0~rc7_amd64.deb
-Size: 5432634
-SHA256: 909487c00e154c6866db0e4389961ae700ff7d8d52a5063a6296258a25fdd41e
-SHA1: e596e9611fa47de2063bff6a1cdf65b590c30592
-MD5sum: f9f96b7067e351d01893a2602aa68193
+Filename: pool/test/libr/libreds/libreds_0.1.0~rc8_amd64.deb
+Size: 5433004
+SHA256: a36158469ab87918b1bd1de9654835fc0307c22738377f0176fa24debed8bc8d
+SHA1: 13fde53dab0dbc613ff5ca9d6755e13095d50754
+MD5sum: cac332056377095203cc727d900dd4dc
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.1.0~rc7
+Version: 0.1.0~rc8
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 2094
@@ -24,26 +24,26 @@ Depends: realmd, sssd, adcli
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/test/libr/libreds-agent/libreds-agent_0.1.0~rc7_amd64.deb
-Size: 954640
-SHA256: 8efbe8bf2449f22721e0345eb5578a82c59bd1992210ce4ea9e823d36d9176c1
-SHA1: 3c6092f057197f4107c3f48fe6dce67cbc9c8e3a
-MD5sum: d8bd3d65b6d5034e7456998311431d75
+Filename: pool/test/libr/libreds-agent/libreds-agent_0.1.0~rc8_amd64.deb
+Size: 954638
+SHA256: 9c7b3a25ab6f576668a4b0990a85f53e66f8e8c2f9b3c5651aee4edaef27b3fd
+SHA1: e824766039a4800d654848e28e7e255d27314b86
+MD5sum: dd8208797f446434b74490787060da48
 Description: LibreDS agent - enrollment, inventory and policies
 
 Package: libreds-dc
-Version: 0.1.0~rc7
+Version: 0.1.0~rc8
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 6435
+Installed-Size: 6443
 Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/test/libr/libreds-dc/libreds-dc_0.1.0~rc7_amd64.deb
-Size: 2801690
-SHA256: 7a20aa07c28313209a1b7a7f085bc9644bc72856454a7cdd4d34007d082f0ecf
-SHA1: 6e42866e528d8716561756ff384e4a4cdd4eec78
-MD5sum: 4a5f124dee3c2c306fd1f7a22fb4181d
+Filename: pool/test/libr/libreds-dc/libreds-dc_0.1.0~rc8_amd64.deb
+Size: 2805742
+SHA256: 82b616795c5d9e569d70ef4e7d89e4d7677af02c88684ea27dc38d0745575959
+SHA1: c3eb4a08c6ba66fc897cc210ae5efd46c0e6607e
+MD5sum: 9a330deb3470f0b80670d8b6f1eca2aa
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 
