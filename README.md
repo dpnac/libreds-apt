@@ -69,8 +69,9 @@ Ne créez pas ce dossier dans un dépôt git.
    - Permissions › Repository permissions › **Contents : Read and write** (rien d'autre) ;
    - Where can this GitHub App be installed? **Only on this account** ;
    - **Create GitHub App**.
-2. Sur la page de l'app : notez le **Client ID** (commence par `Iv`), puis
-   Private keys › **Generate a private key** : un fichier `.pem` est téléchargé.
+2. Sur la page de l'app : notez le **Client ID** (General › About, commence par `Iv`), puis
+   **Credentials** › onglet **Key pairs** › **New key** : un fichier `.pem` est téléchargé
+   (l'onglet « Client secrets » ne sert pas ici).
 3. Menu de gauche › **Install App** › Install (dpnac) › **Only select repositories** ›
    `libreds-apt` › Install.
 
@@ -177,8 +178,8 @@ trousseau : `eval "$(./libreds-apt/tools/apt-keys.sh shell ~/libreds-apt-keys)"`
 par `info`). Avant cette date : `apt-keys.sh init` dans un nouveau dossier, remplacez les secrets
 (étape 3), committez la nouvelle `key.asc` ici et prévenez les utilisateurs de retélécharger la clé.
 
-**Clé de la GitHub App perdue ou compromise** — page de l'app › Private keys : générez-en une
-nouvelle, remplacez le secret `APT_APP_PRIVATE_KEY`, puis supprimez l'ancienne clé de la liste.
+**Clé de la GitHub App perdue ou compromise** — page de l'app › Credentials › Key pairs :
+générez-en une nouvelle (New key), remplacez le secret `APT_APP_PRIVATE_KEY`, puis supprimez l'ancienne clé de la liste.
 
 ## Prolonger la sous-clé (avant expiration)
 
