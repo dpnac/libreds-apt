@@ -1,0 +1,7 @@
+Origin: LibreDS
+Label: LibreDS
+Codename: trixie
+Architectures: amd64 arm64
+Components: stable test
+Description: LibreDS (DPNAC) - open source Directory Services
+SignWith: yes
