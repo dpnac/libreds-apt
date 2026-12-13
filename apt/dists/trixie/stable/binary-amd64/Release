@@ -1,0 +1,5 @@
+Component: stable
+Origin: LibreDS
+Label: LibreDS
+Architecture: amd64
+Description: LibreDS (DPNAC) - open source Directory Services
