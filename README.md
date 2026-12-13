@@ -80,14 +80,15 @@ Ne créez pas ce dossier dans un dépôt git.
 **dpnac/libreds** › Settings › Environments › **New environment** › nom `release` :
 
 1. **Required reviewers** : ajoutez-vous (chaque publication attendra votre approbation).
-   Save protection rules.
+   Save protection rules. *Cette section n'apparaît pas tant que `dpnac/libreds` est privé
+   (offre GitHub actuelle) : la publication part alors dès qu'un tag `v…` est poussé.*
 2. **Deployment branches and tags** : Selected branches and tags › Add rule ›
    type **Tag**, motif `v*`.
 3. **Environment variables** › Add environment variable :
 
 | Nom | Valeur |
 |---|---|
-| `APT_APP_CLIENT_ID` | le Client ID de l'étape 2 |
+| `APT_APP_CLIENT_ID` | le Client ID de l'étape 2 (un secret du même nom fonctionne aussi) |
 
 4. **Environment secrets** › Add environment secret, trois fois :
 
@@ -143,7 +144,8 @@ git push origin v0.1.0-rc1
 
 1. **dpnac/libreds** › Actions › workflow **release** : le job `build` construit les paquets et
    crée une pré-release GitHub.
-2. Le job `publish-apt` attend : **Review deployments** › cochez `release` › **Approve and deploy**.
+2. Le job `publish-apt` démarre ensuite ; si l'approbation est activée (étape 3), il attend :
+   **Review deployments** › cochez `release` › **Approve and deploy**.
 3. Quelques minutes plus tard, `https://libreds.dpnac.fr/apt/dists/trixie/InRelease` existe.
 4. Sur un Debian 13 de test, suivez `index.html` en remplaçant `stable` par `test`, puis
    `apt policy libreds` doit afficher la version `0.1.0~rc1`.
