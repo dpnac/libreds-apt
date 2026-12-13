@@ -1,22 +1,22 @@
 Package: libreds
-Version: 0.1.0~rc4
+Version: 0.1.0~rc5
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 12196
+Installed-Size: 12964
 Depends: postgresql, adduser, ca-certificates
-Recommends: libreds-hydra
+Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/test/libr/libreds/libreds_0.1.0~rc4_arm64.deb
-Size: 4614958
-SHA256: cf905bbb0260707c51aac3791d4f8e666f21112229890c622ca8decd9f50a4de
-SHA1: db7e9a9b3fb8e15fa1a0e47cafaf1164b1e33354
-MD5sum: a744411afbfcd0fe51662ad9178094e1
+Filename: pool/test/libr/libreds/libreds_0.1.0~rc5_arm64.deb
+Size: 4926358
+SHA256: 95090cd426d6e37ac850ff6c81e1d51bcf67805c924f961138dd4901739f1aea
+SHA1: 08dbfcca8065cd6668aa9eac299468368d1a6ed1
+MD5sum: 0ca84d4310eb8f4417fc595ed3738559
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.1.0~rc4
+Version: 0.1.0~rc5
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 2082
@@ -24,26 +24,26 @@ Depends: realmd, sssd, adcli
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/test/libr/libreds-agent/libreds-agent_0.1.0~rc4_arm64.deb
+Filename: pool/test/libr/libreds-agent/libreds-agent_0.1.0~rc5_arm64.deb
 Size: 872260
-SHA256: 2f204a059c3ef67a57e18b459e0f39e533fc872c54b3c16400e33f15f517969b
-SHA1: eac142a04be26d26e9dadab874ea3111ca3ea402
-MD5sum: 756b066b92168b59b363ebc45a34fb0a
+SHA256: 176239108c895ad0e83f4453b0b7d8292f9dc155dca5bc4d9a6836d032603ab4
+SHA1: b1000e2f737045079b7f2ee7471a3e93eac5ac0a
+MD5sum: 7ab5d0669f532086b6d0f0099087b04c
 Description: LibreDS agent - enrollment, inventory and policies
 
 Package: libreds-dc
-Version: 0.1.0~rc4
+Version: 0.1.0~rc5
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 5922
+Installed-Size: 5923
 Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/test/libr/libreds-dc/libreds-dc_0.1.0~rc4_arm64.deb
-Size: 2524050
-SHA256: 771f8c210db3218691f3cef9ce1cd56210e9300e1c2574bdce1f37fab14b6821
-SHA1: 66bbd6d0abe6d95d9a7e64e8c4db685d52a0d71c
-MD5sum: 1374c578583259b22646066b30c2e973
+Filename: pool/test/libr/libreds-dc/libreds-dc_0.1.0~rc5_arm64.deb
+Size: 2531080
+SHA256: d42d6ea11ea26ca07c8c6c1c074679f78daa0db4880d8a139a894b53ba34f567
+SHA1: 2ca741a68f72e1d9f3e148cfd2fa27e7a82028b5
+MD5sum: 33ba5ae9d7b4fc0c7bd0c2881ebaddda
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 

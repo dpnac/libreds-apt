@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: LibreDS
 Label: LibreDS
 Codename: trixie
-Date: Sun, 13 Dec 2026 06:53:49 UTC
+Date: Sun, 13 Dec 2026 07:52:12 UTC
 Architectures: amd64 arm64
 Components: stable test
 Description: LibreDS (DPNAC) - open source Directory Services
@@ -15,11 +15,11 @@ MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 stable/binary-arm64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 stable/binary-arm64/Packages.gz
  cf70eac2e9bbbced19e4d1f15b0ea390 131 stable/binary-arm64/Release
- c6e6ecc22c0e90ec2a5ae40e171429c5 1684 test/binary-amd64/Packages
- b284a658ad90ba15044a6baed4506d1f 803 test/binary-amd64/Packages.gz
+ 1b3cdabeabc46fe1ff108c692ddb3bfb 1696 test/binary-amd64/Packages
+ 6eb115d9d566f17628e64a9214f1bd6f 805 test/binary-amd64/Packages.gz
  c2a24530eb8a145f8b67a9063d8d2896 129 test/binary-amd64/Release
- 635198a2554d4f5e28da2a28ac56b18e 1684 test/binary-arm64/Packages
- 57be136bb39689338ca97354849bd2fd 799 test/binary-arm64/Packages.gz
+ a3587ddff6eb8f202dd7c8408e0d072e 1696 test/binary-arm64/Packages
+ 09f8565932e394507074b807c6fa2e40 807 test/binary-arm64/Packages.gz
  08de9073b6ed077974f657ee143cdfe9 129 test/binary-arm64/Release
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 stable/binary-amd64/Packages
@@ -28,11 +28,11 @@ SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 stable/binary-arm64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 stable/binary-arm64/Packages.gz
  f65dfdb9fea892522eb1c0e1304083446e0ef4f5 131 stable/binary-arm64/Release
- 0351f290a2d7f4d4f57a3c9a1d6706d6590ac164 1684 test/binary-amd64/Packages
- 5d33ee3c75711635f2871a3f5248b7d515265e86 803 test/binary-amd64/Packages.gz
+ 50dd3d01d1e99b4a088ae27c2fb944720c02830f 1696 test/binary-amd64/Packages
+ 951b4cadc6ef373af05989ae9b61eca23632beba 805 test/binary-amd64/Packages.gz
  af1afa70a6a8650693a07e29ac85be592e4e6799 129 test/binary-amd64/Release
- d40def59f5190ceccf9de31ffc8dd1b0035b77b0 1684 test/binary-arm64/Packages
- eeef396d4c86c3830f799aad6cf82a03fd9b814d 799 test/binary-arm64/Packages.gz
+ 7e621f4c6a9c8c46a55045d6eb2b3bef4fff70eb 1696 test/binary-arm64/Packages
+ 1cebd75d7c3feb90d1d08c67626f7b0d1ed86f95 807 test/binary-arm64/Packages.gz
  c39b84f15248636194ebac112ae799b1876a6e54 129 test/binary-arm64/Release
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 stable/binary-amd64/Packages
@@ -41,16 +41,16 @@ SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 stable/binary-arm64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 stable/binary-arm64/Packages.gz
  f760f040e973d8f0fccd410baa705cbac8fdaf8a7dde6dc042cd748e3320342a 131 stable/binary-arm64/Release
- fab45f21eac4e39bb5b406bccd7045c43f264768149ee7048ef9e73693f10c95 1684 test/binary-amd64/Packages
- ccc4f513aba09d40455dfa1b8798b6378cbf924184769bc1b31a52943bfe2d86 803 test/binary-amd64/Packages.gz
+ ef08618f2e4ff436a053d315555ebb914771d9c559781c6990bff0af7180fda3 1696 test/binary-amd64/Packages
+ c6155bd10844c60fd63d4c55d6ec9a40b32ae50b4af2655dd33be69d18bf7520 805 test/binary-amd64/Packages.gz
  bc914b6f8c1f66db5241c9a809a4be4103e64422b350b44e785467f334f7d017 129 test/binary-amd64/Release
- fa32a3652289d14b14c16e92c69d80df72adffda29cfb5c14fa4aa2efb34d581 1684 test/binary-arm64/Packages
- 9a749d154abe445c0b8179578ad53799254fc550a44654afed8dbac346d2b486 799 test/binary-arm64/Packages.gz
+ e17549e1621c1da9d94915439f5e5e6c4ffaa84ad54742a7ae0a592fe613c8f0 1696 test/binary-arm64/Packages
+ 4cd9eb6a49518a97de2e551c349deee4ed69b8a8fe65f170404cf25bf04fb0e1 807 test/binary-arm64/Packages.gz
  e83ec913eaedd981086a59b004733a7de828e7e816786d1841793927fc56fb96 129 test/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCax5A/gAKCRBUewln4dK1
-qvPpAP0WGLxY2iaHHXDoYlHcAUgK1dQ/Rvp4JudsTPUpyPdgzgEAjtgmr2xNFa0D
-Yl64dfY8fFCqbfIlBhIsfwDX/TmSIg4=
-=Squg
+iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCax5OrAAKCRBUewln4dK1
+qtkdAQC5yYKyxmDlCx2LlhKdAPwuiFVB/Jf1krVnuS2nAGq2AAEA87PgjhPAWcK1
+dlzvz5myQUrkZeQ+CH1pcDSmw8FXVAM=
+=pqBe
 -----END PGP SIGNATURE-----
