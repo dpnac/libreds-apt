@@ -4,16 +4,16 @@ Hash: SHA512
 Origin: LibreDS
 Label: LibreDS
 Codename: trixie
-Date: Sun, 13 Dec 2026 10:28:59 UTC
+Date: Wed, 16 Dec 2026 08:46:05 UTC
 Architectures: amd64 arm64
 Components: stable test
 Description: LibreDS (DPNAC) - open source Directory Services
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 stable/binary-amd64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 stable/binary-amd64/Packages.gz
+ 8d2771282ef8392570a2e1e4afa22f18 1688 stable/binary-amd64/Packages
+ f3fc64eb70f0687226165735de1ab62d 809 stable/binary-amd64/Packages.gz
  64048e7415319666aa2d80aacf1b2b34 131 stable/binary-amd64/Release
- d41d8cd98f00b204e9800998ecf8427e 0 stable/binary-arm64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 stable/binary-arm64/Packages.gz
+ 3ac8a2dc69cb9d338cb2b2d43b3f89cf 1688 stable/binary-arm64/Packages
+ 312d31137f00873ee7d601fed0243d25 808 stable/binary-arm64/Packages.gz
  cf70eac2e9bbbced19e4d1f15b0ea390 131 stable/binary-arm64/Release
  2e5e84f395a3172fc80054cdaa5cc18f 1706 test/binary-amd64/Packages
  75e1e54cff50c2d7fc6c4dfeb590b799 815 test/binary-amd64/Packages.gz
@@ -22,11 +22,11 @@ MD5Sum:
  8a0dd3fd8799d472ae7d37a99ba25f65 814 test/binary-arm64/Packages.gz
  08de9073b6ed077974f657ee143cdfe9 129 test/binary-arm64/Release
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 stable/binary-amd64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 stable/binary-amd64/Packages.gz
+ a41553230d947c4a8af31ee1c257253e0c402ce3 1688 stable/binary-amd64/Packages
+ 4cb259a55c5a0e5bb94db8a27407fda610e5955d 809 stable/binary-amd64/Packages.gz
  61984dbf58b4b0d60805c132450a76b5a6096631 131 stable/binary-amd64/Release
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 stable/binary-arm64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 stable/binary-arm64/Packages.gz
+ ec8de5b48a2d687533b6d34dd1c323eb76eb5bc1 1688 stable/binary-arm64/Packages
+ 8f79cc8a92e1e922a25e52b6250368b89377c2b9 808 stable/binary-arm64/Packages.gz
  f65dfdb9fea892522eb1c0e1304083446e0ef4f5 131 stable/binary-arm64/Release
  8f50d5bfe9150d009b9859a84b7049e0cd163814 1706 test/binary-amd64/Packages
  f6bd2403413b2f8a98510e394c38a3cbe2d08d2e 815 test/binary-amd64/Packages.gz
@@ -35,11 +35,11 @@ SHA1:
  c9658e266a280013cd35a1e566cdf100b15e756e 814 test/binary-arm64/Packages.gz
  c39b84f15248636194ebac112ae799b1876a6e54 129 test/binary-arm64/Release
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 stable/binary-amd64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 stable/binary-amd64/Packages.gz
+ 12166d8f39044d5f2546522764116ba8cb2c8f4c3e7d7e9ef4b8066d04c4e9bd 1688 stable/binary-amd64/Packages
+ 8f113d1bec539b6395726cc85f79313c23e4d9574a016bba1d6d369dab8a1871 809 stable/binary-amd64/Packages.gz
  ec44389b97a188b9c45a7da3be0f847a8ffdbea5a5436981413b4370340bf47d 131 stable/binary-amd64/Release
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 stable/binary-arm64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 stable/binary-arm64/Packages.gz
+ 4394a7afdcd434bc48f67bcadeda1ef547bc13d374ce9709deedfb732d7f577b 1688 stable/binary-arm64/Packages
+ f84cc435f1f1371a601f8e34581803f4d7827a5f85616d5a72cbe2f09624c4bb 808 stable/binary-arm64/Packages.gz
  f760f040e973d8f0fccd410baa705cbac8fdaf8a7dde6dc042cd748e3320342a 131 stable/binary-arm64/Release
  39c1e98b34d0ebbf84fd2205bda0b7f65e99da33cd5e478f273a800cca1b544f 1706 test/binary-amd64/Packages
  c9714ae7c12d8b569d23f63e74274ff7b74bd5b2c95f7ad7df1f075e50eccfaf 815 test/binary-amd64/Packages.gz
@@ -49,8 +49,8 @@ SHA256:
  e83ec913eaedd981086a59b004733a7de828e7e816786d1841793927fc56fb96 129 test/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCax5zbAAKCRBUewln4dK1
-qksrAP9LLRIDUHCyxQxMjisfKz8g8PdAKnTlc+Wj3J9/DlzQpgD/TzQZgBfFM/yS
-TeHEEZ7C7zDyiTVZ2K/DHcIud8+SBAY=
-=W6dF
+iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCayJPzQAKCRBUewln4dK1
+qjxLAP9HCsaVyYenknRCovNLffMNii1aGBJ6arVOb7+Q5xDebgEA3P+8oYXR+BP0
+XVxC/FmTCV/SkwHE4tJyzBvrCdOx6gE=
+=+rpS
 -----END PGP SIGNATURE-----

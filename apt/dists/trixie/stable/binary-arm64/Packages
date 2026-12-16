@@ -1,0 +1,49 @@
+Package: libreds
+Version: 0.1.0
+Architecture: arm64
+Maintainer: DPNAC <release@dpnac.fr>
+Installed-Size: 14117
+Depends: postgresql, adduser, ca-certificates
+Recommends: libreds-dc, libreds-hydra
+Homepage: https://libreds.dpnac.fr
+Priority: optional
+Section: admin
+Filename: pool/stable/libr/libreds/libreds_0.1.0_arm64.deb
+Size: 5324302
+SHA256: 5d30e0047288c3ef51da883dec41ba01096a9969bff00a25ec575731f0dd3a5e
+SHA1: 392df0fbde8fa4af96f666afe0a9e64704c08f0b
+MD5sum: 433e19681cd5a19c9a7dd46a2ba64ed2
+Description: LibreDS - open source Directory Services (console, API, workers)
+
+Package: libreds-agent
+Version: 0.1.0
+Architecture: arm64
+Maintainer: DPNAC <release@dpnac.fr>
+Installed-Size: 2082
+Depends: realmd, sssd, adcli
+Homepage: https://libreds.dpnac.fr
+Priority: optional
+Section: admin
+Filename: pool/stable/libr/libreds-agent/libreds-agent_0.1.0_arm64.deb
+Size: 872204
+SHA256: d7eedf84bcd2de45402b6e3fb610588e7728ee5e69cf36e80ea140e1efaebdf2
+SHA1: 210a4343507cf4530391e9f27f1ff7499c497378
+MD5sum: 2abb1c0acc43fc6ddf7768c93158dfb3
+Description: LibreDS agent - enrollment, inventory and policies
+
+Package: libreds-dc
+Version: 0.1.0
+Architecture: arm64
+Maintainer: DPNAC <release@dpnac.fr>
+Installed-Size: 6371
+Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2
+Homepage: https://libreds.dpnac.fr
+Priority: optional
+Section: admin
+Filename: pool/stable/libr/libreds-dc/libreds-dc_0.1.0_arm64.deb
+Size: 2689828
+SHA256: f91158dd211de0c0894f1b079ef856544027184c8e69fd33317c5f6da54b4cfe
+SHA1: 7835a5ff9cb610669ab4dde721c904f0f94a8640
+MD5sum: 260cb4a9d203da71daa43d65e5e66104
+Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
+
