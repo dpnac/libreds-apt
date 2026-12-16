@@ -4,16 +4,16 @@ Hash: SHA512
 Origin: LibreDS
 Label: LibreDS
 Codename: trixie
-Date: Wed, 16 Dec 2026 14:41:42 UTC
+Date: Wed, 16 Dec 2026 16:23:30 UTC
 Architectures: amd64 arm64
 Components: stable test
 Description: LibreDS (DPNAC) - open source Directory Services
 MD5Sum:
- c1dc0c59f5310ae3b955cc8a43c941f7 1815 stable/binary-amd64/Packages
- c446ff8af6aa269bce93e26b60867f43 860 stable/binary-amd64/Packages.gz
+ 2f3c62fd567979407a3646e236c2f242 1815 stable/binary-amd64/Packages
+ 19074684e6e818083896579c604573d5 861 stable/binary-amd64/Packages.gz
  64048e7415319666aa2d80aacf1b2b34 131 stable/binary-amd64/Release
- 6608f9c31419c3fd88eb8b9dad2d5698 1815 stable/binary-arm64/Packages
- 19812cda456ec876784de71757b2566f 860 stable/binary-arm64/Packages.gz
+ 7d42997a80a2384707152b5b2b369745 1815 stable/binary-arm64/Packages
+ 8beffa74970753c5e58eed65f1e2f61a 860 stable/binary-arm64/Packages.gz
  cf70eac2e9bbbced19e4d1f15b0ea390 131 stable/binary-arm64/Release
  2e5e84f395a3172fc80054cdaa5cc18f 1706 test/binary-amd64/Packages
  75e1e54cff50c2d7fc6c4dfeb590b799 815 test/binary-amd64/Packages.gz
@@ -22,11 +22,11 @@ MD5Sum:
  8a0dd3fd8799d472ae7d37a99ba25f65 814 test/binary-arm64/Packages.gz
  08de9073b6ed077974f657ee143cdfe9 129 test/binary-arm64/Release
 SHA1:
- 31c6ed41cfae72523e23df5814eade489c59ffbe 1815 stable/binary-amd64/Packages
- 3560bcf941c109a6b3f6ca3785d3e0cd107ef24e 860 stable/binary-amd64/Packages.gz
+ fa6b3443cfa926b25cce10e6edffa6c101f1447e 1815 stable/binary-amd64/Packages
+ cd92811969fe1034ba21bf06a8dcead51d0b512c 861 stable/binary-amd64/Packages.gz
  61984dbf58b4b0d60805c132450a76b5a6096631 131 stable/binary-amd64/Release
- 2cc5d9f785e6bb80f6d91bd1a0683d946f1f14a7 1815 stable/binary-arm64/Packages
- 87b65d7427390a660d77594aa2b6742edf636277 860 stable/binary-arm64/Packages.gz
+ df712fbfab5307d31ef22793f9d41a5c3d038c86 1815 stable/binary-arm64/Packages
+ b8761b9ef3dff4dff5a17ebb8265691ef73acda2 860 stable/binary-arm64/Packages.gz
  f65dfdb9fea892522eb1c0e1304083446e0ef4f5 131 stable/binary-arm64/Release
  8f50d5bfe9150d009b9859a84b7049e0cd163814 1706 test/binary-amd64/Packages
  f6bd2403413b2f8a98510e394c38a3cbe2d08d2e 815 test/binary-amd64/Packages.gz
@@ -35,11 +35,11 @@ SHA1:
  c9658e266a280013cd35a1e566cdf100b15e756e 814 test/binary-arm64/Packages.gz
  c39b84f15248636194ebac112ae799b1876a6e54 129 test/binary-arm64/Release
 SHA256:
- 748acfd8a3a355aa1a520ad2b537d7ac07ad192c9d5c3b01710eecd9fe687c31 1815 stable/binary-amd64/Packages
- cff7e1eb8c0e0264c5298415b5c14f3753b9004f5243f040bb66063c51055e18 860 stable/binary-amd64/Packages.gz
+ 29266bbbf1fd28b21a388ae0f5a009ed55994d436521df42911f8d522a67ffba 1815 stable/binary-amd64/Packages
+ df7a39f66fe795516222d77f08b64581c0ab330f5f2f39d26ef391cb37993909 861 stable/binary-amd64/Packages.gz
  ec44389b97a188b9c45a7da3be0f847a8ffdbea5a5436981413b4370340bf47d 131 stable/binary-amd64/Release
- 9e770af11f2dcad2df4f951fe244fde200b296be45595ed49d355f6dcc53453c 1815 stable/binary-arm64/Packages
- c0c634de6d36e6d3b6ac293cffa759e23c88e41bdb5f2e97558ce2092419f05f 860 stable/binary-arm64/Packages.gz
+ c9c0ea8270470f0663e8055017f70943831114bca0a5c6563c019b8c76d61f04 1815 stable/binary-arm64/Packages
+ c73702cf2e7f0730b7e358adeb758bc268723693b66b6f40e8d9255de0a6d8e6 860 stable/binary-arm64/Packages.gz
  f760f040e973d8f0fccd410baa705cbac8fdaf8a7dde6dc042cd748e3320342a 131 stable/binary-arm64/Release
  39c1e98b34d0ebbf84fd2205bda0b7f65e99da33cd5e478f273a800cca1b544f 1706 test/binary-amd64/Packages
  c9714ae7c12d8b569d23f63e74274ff7b74bd5b2c95f7ad7df1f075e50eccfaf 815 test/binary-amd64/Packages.gz
@@ -49,8 +49,8 @@ SHA256:
  e83ec913eaedd981086a59b004733a7de828e7e816786d1841793927fc56fb96 129 test/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCayKjJgAKCRBUewln4dK1
-qgcAAQCpjT6f4nrnfOy/d4lgZeggq71Ky7urvn5TE3nc1CWAuAD+KkPYBkT7WG+z
-dkhaPMHQcAfO0hI0BUcTxGZdnQZHvws=
-=uwxL
+iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCayK7AgAKCRBUewln4dK1
+qoxbAP4rwkEOCnNskn0Tsgdo0S+WPELwFQPFmYuqcH+ZRuNOVAEA6fIuJwfoKfv2
+OkNkv3sXbM6VVieizQ3Dc7gd4nXy3w4=
+=HT/d
 -----END PGP SIGNATURE-----
