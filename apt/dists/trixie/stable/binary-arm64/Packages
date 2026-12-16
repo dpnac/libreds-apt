@@ -1,38 +1,39 @@
 Package: libreds
-Version: 0.1.2
+Version: 0.2.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 14181
+Installed-Size: 14309
 Depends: postgresql, adduser, ca-certificates
 Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds/libreds_0.1.2_arm64.deb
-Size: 5326926
-SHA256: 1a6d6550e2744c051acf394f911efe6f17eeb0c0ce258569c26d242891571a86
-SHA1: 0487f7ffa04d3f645e0153e680194059ec182b0c
-MD5sum: 6ddbcd98374f3db1b740aa2687ff223f
+Filename: pool/stable/libr/libreds/libreds_0.2.0_arm64.deb
+Size: 5393676
+SHA256: 764721aa8966da79788d930fde3ec164e32b4fff75220ef90d946f715abdf057
+SHA1: 6ab61d0fe09c3f53939949e37170108af9d2919f
+MD5sum: fe6e117c02e99f2b67cab5d382232f79
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.1.2
+Version: 0.2.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 2082
-Depends: realmd, sssd, adcli
+Installed-Size: 5922
+Depends: adcli, sssd-ad, sssd-tools, libnss-sss, libpam-sss, chrony, sudo, ca-certificates
+Suggests: krb5-user
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-agent/libreds-agent_0.1.2_arm64.deb
-Size: 872206
-SHA256: c51d91666bb34e3fbd21f1f555e4beb96ef9b091fc83fa5026b7fd69337ee393
-SHA1: cddfb2de5dabaf44ab015381632959cb9fc870e5
-MD5sum: 6ad648923098ac168850eac953cee36b
-Description: LibreDS agent - enrollment, inventory and policies
+Filename: pool/stable/libr/libreds-agent/libreds-agent_0.2.0_arm64.deb
+Size: 2517402
+SHA256: 1e1ce13de66999c4054c20231711e5445700b86ac95b61cce3453a668af81486
+SHA1: 1a5bcc6a86757ea7fdfe5bb5b82f1eb161c79873
+MD5sum: 5a6df7dc9080fa7dbc0b05c57d94df5a
+Description: LibreDS agent - joins a Linux server to the domain and applies its access and sudo rules
 
 Package: libreds-dc
-Version: 0.1.2
+Version: 0.2.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 6371
@@ -40,10 +41,10 @@ Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-dc/libreds-dc_0.1.2_arm64.deb
-Size: 2700906
-SHA256: 40ac1e00b46dcd24bac8a3c6e0ee38a18781f1e500afe61d77b7689b8beb60eb
-SHA1: 781cbc4f189389f751e76e1fb322e4835774f37f
-MD5sum: ac380da0e6298b4c23ee09f0f857c109
+Filename: pool/stable/libr/libreds-dc/libreds-dc_0.2.0_arm64.deb
+Size: 2701238
+SHA256: c5ee56bca6b8dfce3ac9f579499fd5f8eb723029ee15f50142da1b262785d3d3
+SHA1: 122fe994b793e9a5b58a7264db50c8a9dd7898a8
+MD5sum: 7607ffe074658dba7d58e87853cd3339
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 
