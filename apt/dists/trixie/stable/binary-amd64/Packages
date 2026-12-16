@@ -1,22 +1,22 @@
 Package: libreds
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 15177
+Installed-Size: 15181
 Depends: postgresql, adduser, ca-certificates
 Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds/libreds_0.1.1_amd64.deb
-Size: 5869974
-SHA256: a60283703f95956a6a5b1bf25a4c542fd096971314a24225b8c99d044aff520a
-SHA1: 134d6fd300345106acdcd253ae580c57a39b5cad
-MD5sum: f16016df7d49e7124b6138222719d4b0
+Filename: pool/stable/libr/libreds/libreds_0.1.2_amd64.deb
+Size: 5870912
+SHA256: 913566ebf0d3c42c714960a4572018885eef36c3cb5c885bbd4a310e183ffe1f
+SHA1: 9f2e3d8de00b9ae2bb8f5b6302587ee68a6eabaa
+MD5sum: 5eace6e6e873460fc8587b6f5bbd60b5
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 2094
@@ -24,26 +24,26 @@ Depends: realmd, sssd, adcli
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-agent/libreds-agent_0.1.1_amd64.deb
-Size: 954624
-SHA256: 2f55fa3dd87009d9ff259af543ac6f0333ddfd83797b0133a672608ccd52c406
-SHA1: 98baf82c0a8f6d771bf53f37546e7cc87c21cfd5
-MD5sum: 4c72eb58089f3c6cb9efd19fcdafacd0
+Filename: pool/stable/libr/libreds-agent/libreds-agent_0.1.2_amd64.deb
+Size: 954626
+SHA256: 09b2387e6a2f359420d12846ab18a46d4d7c4a64f65f70328a490f4019be9819
+SHA1: b60f4a54664cfc670d81732189d8491c74194959
+MD5sum: 3df47ccb21c5ac49ec049e093676f051
 Description: LibreDS agent - enrollment, inventory and policies
 
 Package: libreds-dc
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 6903
+Installed-Size: 6907
 Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-dc/libreds-dc_0.1.1_amd64.deb
-Size: 2987144
-SHA256: 0cb7e48930502d5a15986377c5ba63d4819431563320c27911fede2c50771899
-SHA1: 51cdeabf6f3f586ce30ef85d7afc7032ed4a9afb
-MD5sum: 6c28302cd41826a3c07e89b18e32de64
+Filename: pool/stable/libr/libreds-dc/libreds-dc_0.1.2_amd64.deb
+Size: 2991026
+SHA256: 234b5b9feed55dbcb3e302d53ca3fb9d0b2034c797996558aab004861b90a90c
+SHA1: a79c52bd074c5eab76e2d218dc70f1228dd085db
+MD5sum: d16ee314b1bdc42d7b3f2bb1af9f252f
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 
