@@ -1,39 +1,55 @@
 Package: libreds
-Version: 0.5.2
+Version: 0.6.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 18525
+Installed-Size: 18783
 Depends: postgresql, adduser, ca-certificates
 Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds/libreds_0.5.2_arm64.deb
-Size: 8863254
-SHA256: 0d415429cd68d774b111d882ccbb31e0e3848ac59e5ba27821f0b3a29415cfaa
-SHA1: 7f5118dbfa0067a18f1e697615b9d6f3c53201c6
-MD5sum: e28c1f76dcfbd70b9cc71b4b41ab88bd
+Filename: pool/stable/libr/libreds/libreds_0.6.0_arm64.deb
+Size: 8960648
+SHA256: 6e96ddac9cbcec71bac13f78a170a8b354ec9dc44e69beb7b68de91df058ee33
+SHA1: 92aab2a39c58a16035a32d5a3bbd257e3ed6f165
+MD5sum: 7bb58a857ba1d4ee5833ecf3575d85f1
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.5.2
+Version: 0.6.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 5922
+Installed-Size: 6114
 Depends: adcli, sssd-ad, sssd-tools, libnss-sss, libpam-sss, chrony, sudo, ca-certificates
 Suggests: krb5-user
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-agent/libreds-agent_0.5.2_arm64.deb
-Size: 2532180
-SHA256: 18b4bd5a938116ef3bab14b5bcb0e503de25a7b2cb2112db03d20d2142a549a6
-SHA1: 3d059651598a6c9ebd491153ea684b066294a271
-MD5sum: bb75a08d2e8541fe99ae04965411e784
+Filename: pool/stable/libr/libreds-agent/libreds-agent_0.6.0_arm64.deb
+Size: 2596954
+SHA256: e2c498f4bbc2a26566a2f3059facc4c157bd7b5985d44ae457be26af7e1fd5f1
+SHA1: dc7137a129fbbb21d628d166115aecc531bac6d7
+MD5sum: 1d084e8ecc40e57f97eeb214a09c7d21
 Description: LibreDS agent - joins a Linux server to the domain and applies its access and sudo rules
 
+Package: libreds-cli
+Version: 0.6.0
+Architecture: arm64
+Maintainer: DPNAC <release@dpnac.fr>
+Installed-Size: 5985
+Recommends: openssh-client
+Homepage: https://libreds.dpnac.fr
+Priority: optional
+Section: net
+Filename: pool/stable/libr/libreds-cli/libreds-cli_0.6.0_arm64.deb
+Size: 2520188
+SHA256: 1be707f0eeb0e4d8f41ff4f14dd6cbf0994e2ccafc68ebc07fe82021d4fcc947
+SHA1: c30a818ab3197343a8038696c2e0894b9561256d
+MD5sum: 4faaa374de39b898c939a7432071d72d
+Description: LibreDS command for users - short SSH certificates approved in Mon espace
+
 Package: libreds-dc
-Version: 0.5.2
+Version: 0.6.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 6499
@@ -41,26 +57,26 @@ Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2, sudo
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-dc/libreds-dc_0.5.2_arm64.deb
-Size: 2723264
-SHA256: c32bb7be58a91b614f155067ec9a1e1030554c5a38ad065ae7bc1e21ee2a4114
-SHA1: 14fe5a707e48f0a083de551a7519f5b2ab2664cf
-MD5sum: a3ab5122d5df0317a4b058cfb6ea7c50
+Filename: pool/stable/libr/libreds-dc/libreds-dc_0.6.0_arm64.deb
+Size: 2723266
+SHA256: 63955c405640ab2529cff594906f5effb1c1a7fbf318f5032ae9f7195aa4ad89
+SHA1: 898fd313b0de7745c2bbcad3efa928295595f7e2
+MD5sum: bc5e58de85ad5f81bdbd3ce601ef4a89
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 
 Package: libreds-hydra
-Version: 0.5.2
+Version: 0.6.0
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 37544
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-hydra/libreds-hydra_0.5.2_arm64.deb
-Size: 9512340
-SHA256: e892999c91a30ce3f0321705c9ebad2654baa39636146429abcd37fccb53e444
-SHA1: faf64ee37d89c095c2ea9464ae712437d81f060b
-MD5sum: f8af8d600f91edaffc892b893bb6ee7e
+Filename: pool/stable/libr/libreds-hydra/libreds-hydra_0.6.0_arm64.deb
+Size: 9511816
+SHA256: 253b73259e3f06334d3f0fed82a79572a6844b4ae6d9455c7ca47cfb1f1c2c5e
+SHA1: 4554243d1be4ee5df16cfdc5e7584d140b5a2718
+MD5sum: baaf81fce323f0fb851730291c17eb1d
 Description: Ory Hydra 2.3.0 for LibreDS single sign-on
  OpenID Connect and OAuth 2.0 server, run by libreds as a child process
  (login, consent and second factor are handled by LibreDS).
