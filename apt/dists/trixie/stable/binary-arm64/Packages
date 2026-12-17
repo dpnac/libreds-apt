@@ -1,22 +1,22 @@
 Package: libreds
-Version: 0.6.0
+Version: 0.6.2
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 18783
+Installed-Size: 25453
 Depends: postgresql, adduser, ca-certificates
 Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds/libreds_0.6.0_arm64.deb
-Size: 8960648
-SHA256: 6e96ddac9cbcec71bac13f78a170a8b354ec9dc44e69beb7b68de91df058ee33
-SHA1: 92aab2a39c58a16035a32d5a3bbd257e3ed6f165
-MD5sum: 7bb58a857ba1d4ee5833ecf3575d85f1
+Filename: pool/stable/libr/libreds/libreds_0.6.2_arm64.deb
+Size: 11846854
+SHA256: f7f2736603e60fb6d3dfcfa06e308c9b3dcac89a60f64c15d8515978f1d902ba
+SHA1: 1392f5a3b3556e5059c062ab26ebf010f37caaca
+MD5sum: 67c69d1e6abdcd55a3a0cc18ee8aace9
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.6.0
+Version: 0.6.2
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 6114
@@ -25,31 +25,31 @@ Suggests: krb5-user
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-agent/libreds-agent_0.6.0_arm64.deb
+Filename: pool/stable/libr/libreds-agent/libreds-agent_0.6.2_arm64.deb
 Size: 2596954
-SHA256: e2c498f4bbc2a26566a2f3059facc4c157bd7b5985d44ae457be26af7e1fd5f1
-SHA1: dc7137a129fbbb21d628d166115aecc531bac6d7
-MD5sum: 1d084e8ecc40e57f97eeb214a09c7d21
+SHA256: 70d3e25645a993f422ca7737389a02e9c94a4454ddc51d851ca3b97fcdd57077
+SHA1: 4e5a09804c32b478f6b5747c16a127e20e4e077c
+MD5sum: 98b1928985698ebb7417a1787c4a2a5a
 Description: LibreDS agent - joins a Linux server to the domain and applies its access and sudo rules
 
 Package: libreds-cli
-Version: 0.6.0
+Version: 0.6.2
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 5985
+Installed-Size: 6049
 Recommends: openssh-client
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: net
-Filename: pool/stable/libr/libreds-cli/libreds-cli_0.6.0_arm64.deb
-Size: 2520188
-SHA256: 1be707f0eeb0e4d8f41ff4f14dd6cbf0994e2ccafc68ebc07fe82021d4fcc947
-SHA1: c30a818ab3197343a8038696c2e0894b9561256d
-MD5sum: 4faaa374de39b898c939a7432071d72d
+Filename: pool/stable/libr/libreds-cli/libreds-cli_0.6.2_arm64.deb
+Size: 2561152
+SHA256: cea22224fbae6602b36f693258cf24b0dd01b7c233ff511936c063dd19c23fe0
+SHA1: f32de267673b1ccb3c5496ab7ce5bbc8b0ae1acf
+MD5sum: f4dbbc32a5c7261e5b1fcf975dbfc303
 Description: LibreDS command for users - short SSH certificates approved in Mon espace
 
 Package: libreds-dc
-Version: 0.6.0
+Version: 0.6.2
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 6499
@@ -57,26 +57,26 @@ Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2, sudo
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-dc/libreds-dc_0.6.0_arm64.deb
+Filename: pool/stable/libr/libreds-dc/libreds-dc_0.6.2_arm64.deb
 Size: 2723266
-SHA256: 63955c405640ab2529cff594906f5effb1c1a7fbf318f5032ae9f7195aa4ad89
-SHA1: 898fd313b0de7745c2bbcad3efa928295595f7e2
-MD5sum: bc5e58de85ad5f81bdbd3ce601ef4a89
+SHA256: 53f7a4cd6774e3c2076213f1da957e5d03e1cf685ead69cff1fca880d323e842
+SHA1: aee0be2d474742c24c14c7391bd6d335f3684291
+MD5sum: 040710709a34f3937b3b84aac4cd2cfa
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 
 Package: libreds-hydra
-Version: 0.6.0
+Version: 0.6.2
 Architecture: arm64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 37544
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-hydra/libreds-hydra_0.6.0_arm64.deb
-Size: 9511816
-SHA256: 253b73259e3f06334d3f0fed82a79572a6844b4ae6d9455c7ca47cfb1f1c2c5e
-SHA1: 4554243d1be4ee5df16cfdc5e7584d140b5a2718
-MD5sum: baaf81fce323f0fb851730291c17eb1d
+Filename: pool/stable/libr/libreds-hydra/libreds-hydra_0.6.2_arm64.deb
+Size: 9514568
+SHA256: 5f4b5c62dea17c709072eb7efe76aeda2c344a00da66f580d085e571c17c1f07
+SHA1: 7bc408bbcb3a94e089533f5cc71f6c45b160d06b
+MD5sum: f021fe4cfa3c0813c18daf1276cf0d0c
 Description: Ory Hydra 2.3.0 for LibreDS single sign-on
  OpenID Connect and OAuth 2.0 server, run by libreds as a child process
  (login, consent and second factor are handled by LibreDS).
