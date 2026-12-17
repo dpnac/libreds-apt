@@ -1,39 +1,39 @@
 Package: libreds
-Version: 0.4.13
+Version: 0.5.0
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 19668
+Installed-Size: 19740
 Depends: postgresql, adduser, ca-certificates
 Recommends: libreds-dc, libreds-hydra
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds/libreds_0.4.13_amd64.deb
-Size: 9423378
-SHA256: 90506ca334155aa82ba24c56b913ae21010c1e93facb3be4f41c3af270a2516e
-SHA1: 76a9e2066c963a86eefbe9cafdf95f2d99872dba
-MD5sum: bd01f25ea6dac9e168232aae8688d958
+Filename: pool/stable/libr/libreds/libreds_0.5.0_amd64.deb
+Size: 9451268
+SHA256: 1b5158c57211a7d24f0c0e1bd82644e08b40b756ed1b383c754758ec3f226f74
+SHA1: 8465fbd04a9b7fd5b3126e67c6f619fd708c29a9
+MD5sum: 5a3ac3f5b770e018e62c8b638ad46a92
 Description: LibreDS - open source Directory Services (console, API, workers)
 
 Package: libreds-agent
-Version: 0.4.13
+Version: 0.5.0
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
-Installed-Size: 6414
+Installed-Size: 6426
 Depends: adcli, sssd-ad, sssd-tools, libnss-sss, libpam-sss, chrony, sudo, ca-certificates
 Suggests: krb5-user
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-agent/libreds-agent_0.4.13_amd64.deb
-Size: 2796590
-SHA256: 8e72b4f5196eeb7fb2e2e4e6128ac491af26c588d0df96071f4e09557febed6f
-SHA1: dc1774a35e969bcb8d0c3ca2377f043d0c2f28c2
-MD5sum: 6218845f6cf96b35a0fb02ef7265ac51
+Filename: pool/stable/libr/libreds-agent/libreds-agent_0.5.0_amd64.deb
+Size: 2798538
+SHA256: b37f0e3c68c7ec08686b7395435a20f9ebb2ad42c10e3c20e2e789b94bf65d35
+SHA1: f74566e8b371da908093875d33365164d92cb780
+MD5sum: f0c7a5203200eb7783b5f9f657053320
 Description: LibreDS agent - joins a Linux server to the domain and applies its access and sudo rules
 
 Package: libreds-dc
-Version: 0.4.13
+Version: 0.5.0
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 6935
@@ -41,26 +41,26 @@ Depends: samba-ad-dc, chrony, krb5-user, ldb-tools, rsync, iproute2, sudo
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-dc/libreds-dc_0.4.13_amd64.deb
-Size: 3002570
-SHA256: a629e41650d377e315d3557f6074da80ea2c7a12e4f67c65b5248ec74ae41cf8
-SHA1: c3b6294916dd321796ca2c142e6f166155108e2b
-MD5sum: caca62e5d661f0d6a790bb5b69381821
+Filename: pool/stable/libr/libreds-dc/libreds-dc_0.5.0_amd64.deb
+Size: 3002562
+SHA256: 4a18655668530732609573c996a58508a373d5ab97148660395e6e3bbb25bac7
+SHA1: 4360e82dfcf0a126e8edaa0cae53e8c18c091f8a
+MD5sum: 20927a4718a11df8993d63f95eac11d7
 Description: LibreDS domain controller companion (Samba AD DC: provision, join, SYSVOL, health)
 
 Package: libreds-hydra
-Version: 0.4.13
+Version: 0.5.0
 Architecture: amd64
 Maintainer: DPNAC <release@dpnac.fr>
 Installed-Size: 38884
 Homepage: https://libreds.dpnac.fr
 Priority: optional
 Section: admin
-Filename: pool/stable/libr/libreds-hydra/libreds-hydra_0.4.13_amd64.deb
-Size: 10789896
-SHA256: bd211843ae4b17434222ccf729cbe6f120c2a8c1c5742d1dae0d49deadc131eb
-SHA1: a0bdcb9c2682defc47432c7f1224998b01623821
-MD5sum: d8de72b91dbfa559f9b7063a1be5b9d6
+Filename: pool/stable/libr/libreds-hydra/libreds-hydra_0.5.0_amd64.deb
+Size: 10789532
+SHA256: 547a02452205e77f75b1943f69f25e58d5a157e530b8aa292018c6501a6368e9
+SHA1: 2975e6ed424ec118f8ebf78f0cefb084d0bb90c7
+MD5sum: 35d971bec5c9c2a164f5d02f0c97162f
 Description: Ory Hydra 2.3.0 for LibreDS single sign-on
  OpenID Connect and OAuth 2.0 server, run by libreds as a child process
  (login, consent and second factor are handled by LibreDS).
