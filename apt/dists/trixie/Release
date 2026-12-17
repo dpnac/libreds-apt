@@ -1,16 +1,16 @@
 Origin: LibreDS
 Label: LibreDS
 Codename: trixie
-Date: Thu, 17 Dec 2026 08:05:01 UTC
+Date: Thu, 17 Dec 2026 08:36:40 UTC
 Architectures: amd64 arm64
 Components: stable test
 Description: LibreDS (DPNAC) - open source Directory Services
 MD5Sum:
- fc4de3bcc55989d0ecd979058c88b9b7 2437 stable/binary-amd64/Packages
- f1894abb18139b6bb07061be7a7948f6 1085 stable/binary-amd64/Packages.gz
+ ffbdf599101632fe9d8f40a66367fa56 2437 stable/binary-amd64/Packages
+ 8c408de106fc1093e3abedc744a1543e 1085 stable/binary-amd64/Packages.gz
  64048e7415319666aa2d80aacf1b2b34 131 stable/binary-amd64/Release
- ca94a667959292024c20ee5378538e4e 2436 stable/binary-arm64/Packages
- 76cc466dd0ca84eb28260442c98fb265 1084 stable/binary-arm64/Packages.gz
+ e01c4eff3ca03ae25ca0f9f80e22a418 2436 stable/binary-arm64/Packages
+ da88856d6f0b62b1c7fdcfbd343c1d3f 1083 stable/binary-arm64/Packages.gz
  cf70eac2e9bbbced19e4d1f15b0ea390 131 stable/binary-arm64/Release
  2e5e84f395a3172fc80054cdaa5cc18f 1706 test/binary-amd64/Packages
  75e1e54cff50c2d7fc6c4dfeb590b799 815 test/binary-amd64/Packages.gz
@@ -19,11 +19,11 @@ MD5Sum:
  8a0dd3fd8799d472ae7d37a99ba25f65 814 test/binary-arm64/Packages.gz
  08de9073b6ed077974f657ee143cdfe9 129 test/binary-arm64/Release
 SHA1:
- 9167c41b80ffb9237517ec8e06816dd78dc78703 2437 stable/binary-amd64/Packages
- 3a7c5a77cfe4b981ea4a7172a21ea670c86b2ec9 1085 stable/binary-amd64/Packages.gz
+ ff70dc4524a0ff2663cec0f3110036ee9be25d9a 2437 stable/binary-amd64/Packages
+ 9e6dbf76b5f5dd996911e9ad2a16f9a7d997c2a6 1085 stable/binary-amd64/Packages.gz
  61984dbf58b4b0d60805c132450a76b5a6096631 131 stable/binary-amd64/Release
- 6d51f96d5123629b760b287f7dbc1d779d9db8f8 2436 stable/binary-arm64/Packages
- 02dc79ba928086da19813137288a4069f028d043 1084 stable/binary-arm64/Packages.gz
+ 821c0c92b942b8b98c6b1e20831fb7854bbd7b38 2436 stable/binary-arm64/Packages
+ ab64828be8dce0418058de1e9fcdd78384f31ec5 1083 stable/binary-arm64/Packages.gz
  f65dfdb9fea892522eb1c0e1304083446e0ef4f5 131 stable/binary-arm64/Release
  8f50d5bfe9150d009b9859a84b7049e0cd163814 1706 test/binary-amd64/Packages
  f6bd2403413b2f8a98510e394c38a3cbe2d08d2e 815 test/binary-amd64/Packages.gz
@@ -32,11 +32,11 @@ SHA1:
  c9658e266a280013cd35a1e566cdf100b15e756e 814 test/binary-arm64/Packages.gz
  c39b84f15248636194ebac112ae799b1876a6e54 129 test/binary-arm64/Release
 SHA256:
- 90ee1213a3798107a9fb2f612aeea978c47a34ab4d926f2cdb016285c87d7bb4 2437 stable/binary-amd64/Packages
- ea8fcb6f8544cccff4db3a673b33fb12f6e7efcb21f4686625393f84a73f4cb5 1085 stable/binary-amd64/Packages.gz
+ aa1c6bac1a5923dd86ef9a2381c3d83e841e0514e1177c07106925030d875e4d 2437 stable/binary-amd64/Packages
+ 48ec156d6ced067430e5fcd878544a48b8661f45ddc73ff499af4b84dfecd225 1085 stable/binary-amd64/Packages.gz
  ec44389b97a188b9c45a7da3be0f847a8ffdbea5a5436981413b4370340bf47d 131 stable/binary-amd64/Release
- e4a417fdcb923a9ebf7c9b6200ddd12bc2470294b516e434cf61dda58643e09d 2436 stable/binary-arm64/Packages
- 27ac35c192f422fdf007f14f27a2aa321c6dd363e7ffb21eecad3101575cef25 1084 stable/binary-arm64/Packages.gz
+ 5200f88cea2053a7cd525a609724444e7a05bc19db17fd3774b191ef5cc97d56 2436 stable/binary-arm64/Packages
+ 7140836515b5af5c783af89f0a702848a81690eb505b38d83c1ac1e6b9faa742 1083 stable/binary-arm64/Packages.gz
  f760f040e973d8f0fccd410baa705cbac8fdaf8a7dde6dc042cd748e3320342a 131 stable/binary-arm64/Release
  39c1e98b34d0ebbf84fd2205bda0b7f65e99da33cd5e478f273a800cca1b544f 1706 test/binary-amd64/Packages
  c9714ae7c12d8b569d23f63e74274ff7b74bd5b2c95f7ad7df1f075e50eccfaf 815 test/binary-amd64/Packages.gz
