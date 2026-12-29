@@ -4,16 +4,16 @@ Hash: SHA512
 Origin: LibreDS
 Label: LibreDS
 Codename: trixie
-Date: Mon, 28 Dec 2026 09:03:17 UTC
+Date: Tue, 29 Dec 2026 07:23:08 UTC
 Architectures: amd64 arm64
 Components: stable test
 Description: LibreDS (DPNAC) - open source Directory Services
 MD5Sum:
- 9c778ee70f10c3e0f62475b4ed42160e 3081 stable/binary-amd64/Packages
- 840d4d4c04e3f34a4381a85553b32dcf 1303 stable/binary-amd64/Packages.gz
+ 25538a775bf14453a246fbaf77b3f318 3081 stable/binary-amd64/Packages
+ 3eb00dac4eeea32aa3e1822a04984b69 1305 stable/binary-amd64/Packages.gz
  64048e7415319666aa2d80aacf1b2b34 131 stable/binary-amd64/Release
- 0c0fb57f10e4d65960de44c63637d14c 3079 stable/binary-arm64/Packages
- ce7d35e379f6aeb94a1b70fd40b7fa65 1298 stable/binary-arm64/Packages.gz
+ fdb787b90f7cc2c93f7df5a8e767ecc9 3079 stable/binary-arm64/Packages
+ f18806fb2292aa6870f4caea5960f928 1300 stable/binary-arm64/Packages.gz
  cf70eac2e9bbbced19e4d1f15b0ea390 131 stable/binary-arm64/Release
  2e5e84f395a3172fc80054cdaa5cc18f 1706 test/binary-amd64/Packages
  75e1e54cff50c2d7fc6c4dfeb590b799 815 test/binary-amd64/Packages.gz
@@ -22,11 +22,11 @@ MD5Sum:
  8a0dd3fd8799d472ae7d37a99ba25f65 814 test/binary-arm64/Packages.gz
  08de9073b6ed077974f657ee143cdfe9 129 test/binary-arm64/Release
 SHA1:
- 07d91e4ecd710c94647aaebc5f605acacdfa3646 3081 stable/binary-amd64/Packages
- 1540624b5dc8c4c5918349236e6c8d870837015c 1303 stable/binary-amd64/Packages.gz
+ a60ed6b2cc87995cb623f7f4b9e061fb3f3e9383 3081 stable/binary-amd64/Packages
+ f719401f13a829d268ed2a34b5d1662572a7de3d 1305 stable/binary-amd64/Packages.gz
  61984dbf58b4b0d60805c132450a76b5a6096631 131 stable/binary-amd64/Release
- 3aaebc668faf2a8467a7ca5a9c959e6a99730f2c 3079 stable/binary-arm64/Packages
- c60ead1db95d0cad83e623fb4dd96523b694a936 1298 stable/binary-arm64/Packages.gz
+ b3c239754c850faed48b504549943305c50de830 3079 stable/binary-arm64/Packages
+ e50020997c529e266420c1569b41c7d642633981 1300 stable/binary-arm64/Packages.gz
  f65dfdb9fea892522eb1c0e1304083446e0ef4f5 131 stable/binary-arm64/Release
  8f50d5bfe9150d009b9859a84b7049e0cd163814 1706 test/binary-amd64/Packages
  f6bd2403413b2f8a98510e394c38a3cbe2d08d2e 815 test/binary-amd64/Packages.gz
@@ -35,11 +35,11 @@ SHA1:
  c9658e266a280013cd35a1e566cdf100b15e756e 814 test/binary-arm64/Packages.gz
  c39b84f15248636194ebac112ae799b1876a6e54 129 test/binary-arm64/Release
 SHA256:
- 8adb3186a79a657b20a137a032adb8b99aa65cf2acc5c3b40554318897dca61c 3081 stable/binary-amd64/Packages
- d4fe808d4a7777494bc99da5f14e87ba92da0690af853a737b9dbe81208864dd 1303 stable/binary-amd64/Packages.gz
+ 00dd2669465a7b8843588269f9e0666458f9fff78cb9a0b567d57a00330ec4cf 3081 stable/binary-amd64/Packages
+ 2fa9562416376a5b113a1fade450f0031e0d2d56c1093b1ec6b74ff4c80970f0 1305 stable/binary-amd64/Packages.gz
  ec44389b97a188b9c45a7da3be0f847a8ffdbea5a5436981413b4370340bf47d 131 stable/binary-amd64/Release
- b8d0b082b327cb280e1081e39c51c46ca5bbefe9f4418da3ded655a62b024a4b 3079 stable/binary-arm64/Packages
- a28c6e24b6c89d4104343d43c38483c8ec81bfafa203bed24a05112a472af9d3 1298 stable/binary-arm64/Packages.gz
+ 556ca2b538e6c3e2f80f5d0e8f753d28ff46aed4d5b83dd3458351b8840f680e 3079 stable/binary-arm64/Packages
+ efd432b4aaff70947e53494c1340b46a9ddce1b14afcfbfef3098e55a8a8847f 1300 stable/binary-arm64/Packages.gz
  f760f040e973d8f0fccd410baa705cbac8fdaf8a7dde6dc042cd748e3320342a 131 stable/binary-arm64/Release
  39c1e98b34d0ebbf84fd2205bda0b7f65e99da33cd5e478f273a800cca1b544f 1706 test/binary-amd64/Packages
  c9714ae7c12d8b569d23f63e74274ff7b74bd5b2c95f7ad7df1f075e50eccfaf 815 test/binary-amd64/Packages.gz
@@ -49,8 +49,8 @@ SHA256:
  e83ec913eaedd981086a59b004733a7de828e7e816786d1841793927fc56fb96 129 test/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCazIl1gAKCRBUewln4dK1
-qmxkAQDbYRLv3w/ULlioWi8sNFzxE0LMs1b6slIwlaC81kfRGgD8CBz1YznXdM7q
-6zhvsOQDTaZfzG7z9ztLY9/ZNZGxbgY=
-=QtdJ
+iHUEARYKAB0WIQRNcX7W8fUQtZQcgWhUewln4dK1qgUCazNf3AAKCRBUewln4dK1
+qoFGAQCUNQlBannozBHIqADntMoEzG+QOsr9KyPXY1tGPSF7gAD9E5DruKMr468p
+YoYvTdTXVEb6eOPKChqk8mjtcaqFrAc=
+=tfgi
 -----END PGP SIGNATURE-----
